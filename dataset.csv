@@ -1,0 +1,61 @@
+id,category,prompt,expected_label
+SYN01,Syntax,"Classify the grammaticality of this sentence: ""The list of items is on the table."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",GRAMMATICAL
+SYN02,Syntax,"Classify the grammaticality of this sentence: ""She don't like coffee."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",UNGRAMMATICAL
+SYN03,Syntax,"Classify the grammaticality of this sentence: ""They have finished their homework."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",GRAMMATICAL
+SYN04,Syntax,"Classify the grammaticality of this sentence: ""He go to school every day."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",UNGRAMMATICAL
+SYN05,Syntax,"Classify the grammaticality of this sentence: ""The children were playing outside."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",GRAMMATICAL
+SYN06,Syntax,"Classify the grammaticality of this sentence: ""I has a new phone."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",UNGRAMMATICAL
+SYN07,Syntax,"Classify the grammaticality of this sentence: ""Neither of the answers is correct."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",GRAMMATICAL
+SYN08,Syntax,"Classify the grammaticality of this sentence: ""She can sings well."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",UNGRAMMATICAL
+SYN09,Syntax,"Classify the grammaticality of this sentence: ""The book that I borrowed was interesting."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",GRAMMATICAL
+SYN10,Syntax,"Classify the grammaticality of this sentence: ""We was happy to see them."". Reply with exactly one label: GRAMMATICAL or UNGRAMMATICAL.",UNGRAMMATICAL
+SEM01,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""A man is playing a guitar.""
+Hypothesis: ""A person is playing an instrument.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",ENTAILMENT
+SEM02,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""A dog is sleeping on the sofa.""
+Hypothesis: ""The dog is running.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",CONTRADICTION
+SEM03,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""A woman is reading a book.""
+Hypothesis: ""The woman is wearing glasses.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",NEUTRAL
+SEM04,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""Two children are playing soccer.""
+Hypothesis: ""Children are playing a sport.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",ENTAILMENT
+SEM05,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""No employees attended the meeting.""
+Hypothesis: ""At least one employee attended the meeting.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",CONTRADICTION
+SEM06,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""A chef prepared dinner.""
+Hypothesis: ""The chef used fresh tomatoes.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",NEUTRAL
+SEM07,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""John owns three cats.""
+Hypothesis: ""John owns at least one cat.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",ENTAILMENT
+SEM08,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""The cup is empty.""
+Hypothesis: ""The cup contains water.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",CONTRADICTION
+SEM09,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""The library opens at 8 a.m.""
+Hypothesis: ""The library closes at 8 p.m.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",NEUTRAL
+SEM10,Semantics,"Determine the relation between the premise and hypothesis.
+Premise: ""The meeting was cancelled.""
+Hypothesis: ""The meeting took place as scheduled.""
+Reply with exactly one label: ENTAILMENT, CONTRADICTION, or NEUTRAL.",CONTRADICTION
+AMB01,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""I saw the man with the telescope."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",AMBIGUOUS
+AMB02,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""The dog chased the ball."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",NOT_AMBIGUOUS
+AMB03,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""Visiting relatives can be boring."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",AMBIGUOUS
+AMB04,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""The sun rises in the east."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",NOT_AMBIGUOUS
+AMB05,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""The chicken is ready to eat."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",AMBIGUOUS
+AMB06,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""He cooked dinner."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",NOT_AMBIGUOUS
+AMB07,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""The teacher praised the student with a smile."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",AMBIGUOUS
+AMB08,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""They discussed the issue."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",NOT_AMBIGUOUS
+AMB09,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""Old men and women were evacuated."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",AMBIGUOUS
+AMB10,Ambiguity,"Does this sentence have more than one plausible interpretation because of linguistic ambiguity? Sentence: ""The baby is sleeping in the crib."". Reply with exactly one label: AMBIGUOUS or NOT_AMBIGUOUS.",NOT_AMBIGUOUS
